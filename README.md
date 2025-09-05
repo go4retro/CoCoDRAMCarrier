@@ -6,6 +6,14 @@ There's minimal logic on the PCB.  The 4164 DRAMs have separate inout and output
 
 I designed this board to match the 4464 spacing on later CoCo2 models, so that SRAM replacements for that design would also work here.
 
+THere are three designs:
+
+- Supporting the 8709285 PCB (CoCo 1 used this, it has all DRAMs in a row)
+
+- Supporting the 8709416 PCB (CoCo 2 used this, it has all DRAMs in a row, but farther apart)
+
+- sSupporting the 20261043 PCB (CoCo 2, it has DRAMs in 2 rows, top has 3, bottom has 5)
+
 I am considering creating a run of these designs.  Let me know if there is interest.
 
 ## License
